@@ -1,0 +1,24 @@
+{
+  "name": "meteor",
+  "displayName": "Meteor",
+  "version": "0.1.0",
+  "description": "Tu cuenta de Meteor dentro de Claude: el conector con tu API key y el método de los Mets. Hoy trae la base de Meteor, Clip (videos con animación en tu computador) y Clip autor (recetas y estilos de Meteor Studio).",
+  "author": {
+    "name": "Meteor",
+    "url": "https://meteor.com.co"
+  },
+  "homepage": "https://github.com/Welcome-To-Meteor/meteor-para-claude",
+  "repository": "https://github.com/Welcome-To-Meteor/meteor-para-claude",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://meteor.com.co/politica-de-privacidad",
+  "keywords": ["meteor", "whatsapp", "crm", "mets", "video", "motion-graphics", "remotion", "hyperframes"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "API key de Meteor",
+      "description": "Créala en Meteor: Ajustes → Desarrolladores → Crear API key, entorno live. Dale los permisos de lo que quieras que Claude haga en tu cuenta (todos los grupos, si quieres que haga de todo); para Clip hacen falta mcp:use, business:read, agents:read, agents:write, files:read, files:write y audio:generate. Empieza con met_live_.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
